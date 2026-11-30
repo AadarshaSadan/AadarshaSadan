@@ -88,12 +88,10 @@ Building high-integrity, high-concurrency platforms at the intersection of syste
 
 ### GitHub Analytics & Activity
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AadarshaSadan&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AadarshaSadan&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AadarshaSadan&layout=compact&hide_border=true&theme=tokyonight" />
   <br />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=AadarshaSadan&theme=tokyonight&hide_border=true" />
-  <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AadarshaSadan&theme=tokyo-night&hide_border=true&area=true" />
   <br />
   <img src="https://raw.githubusercontent.com/AadarshaSadan/AadarshaSadan/output/github-contribution-grid-snake-dark.svg" />
 </div>
