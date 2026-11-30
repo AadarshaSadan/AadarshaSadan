@@ -3,8 +3,9 @@
 # Aadarsha Bajagain
 ### Chief Technology Officer (CTO) · Systems Architect · Full-Stack & Cloud Engineering Leader
 
-Designing multi-tenant SaaS platforms, healthcare & enterprise systems, AI/ML engines, and resilient DevOps infrastructure.
+Building high-integrity, high-concurrency platforms at the intersection of systems architecture, cloud DevOps, and AI — scaling digital products for 150+ global businesses and 100k+ users.
 
+[![Website](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://aadarshabajagain.com.np/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aadarsha-bajagain-609a46161/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bajagainsadan@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AadarshaSadan)
@@ -14,8 +15,8 @@ Designing multi-tenant SaaS platforms, healthcare & enterprise systems, AI/ML en
 ---
 
 ### Executive Overview
-- **Architecture & Modernization**: Consolidating fragmented microservices into high-performance modular monoliths and designing multi-tenant SaaS platforms with strict tenant isolation and RBAC.
-- **End-to-End Delivery**: Leading architecture, backend APIs, web portals, native/cross-platform mobile apps, and AI/ML pipelines across **Ayata Incorporation**, **NepalDecor**, and **VerifyLabs**.
+- **Architecture & Modernization**: Co-founder & CTO at **Ayata Inc.** (8+ years experience) — consolidating fragmented microservices into high-performance modular monoliths and designing multi-tenant SaaS platforms with strict tenant isolation and RBAC.
+- **End-to-End Delivery**: Directing technology strategy across 8+ SaaS products, RAG/AI integrations, gov-tech, health-tech (HL7/FHIR), and mobile engineering (**Ayata Incorporation**, **NepalDecor**, **VerifyLabs.ai**).
 - **Cloud, DevOps & Reliability**: Automating CI/CD pipelines, containerized deployments, Nginx reverse-proxying, zero-downtime releases, and production observability on AWS & DigitalOcean.
 
 ---
@@ -23,16 +24,15 @@ Designing multi-tenant SaaS platforms, healthcare & enterprise systems, AI/ML en
 ### Flagship Systems & Organizations
 | System | Domain & Impact | Stack |
 |---|---|---|
-| **Zunun LMS** | Multi-tenant K–12 LMS (`Ayata-Incorporation`) — consolidated 10 Go microservices into a unified modular monolith serving web & mobile | `Go` · `Fiber` · `gRPC` · `PostgreSQL` · `Redis` · `React` · `Flutter` |
-| **HMIS & PACS** | Hospital Management Information System, NepalEHR (`nepalehr-config`), and Medical Imaging PACS (`pacs-backend`, `pacs-fe`, `bnbpacs`) | `Python` · `Java` · `React` · `PostgreSQL` · `Docker` |
-| **IHRTrack / Aura** | Enterprise HR, attendance & workforce management suite (`ihrTrack_landing`, `aura-backend-go`, `aura-ml-engine`, `ams_flutter`) | `Go` · `Python` · `TypeScript` · `Flutter` · `ML` |
-| **NepalDecor** | E-commerce & marketplace platform (`Nepaldecor` / `Ayata-Incorporation`: `nepaldecor-backend-django`, `nepaldecor-frontend`, `nepaldecor-flutter`) | `Python` · `Django` · `Next.js` · `TypeScript` · `Flutter` |
-| **AI-Interviewer** | AI-powered technical interviewing and automated candidate evaluation platform | `Python` · `AI / LLM` |
-| **CV Analysis Engine** | Python-based `.docx` resume parser, NLP scoring, and personality prediction (`Personality-predication-CV-analysis`) | `Python` · `NLP` · `scikit-learn` |
-| **Gym-X** | Full-stack gym & fitness management web portal and mobile application (`gym-x`, `gym-x-mobile`) | `TypeScript` · `Flutter` · `Dart` |
-| **Avyaas & EdTech** | Competitive exam prep & learning platform across backend, web, Flutter, and native Android (`avyaas-backend-v3`, `ebidhya-android`) | `Go` · `React` · `Flutter` · `Kotlin` |
-| **SpeakUp & Monlam** | Civic engagement & enterprise platform portals and mobile apps (`Ayata-Outsource`) | `Python` · `React` · `Flutter` |
-| **Rickshaw & VerifyLabs** | Membership management under Khalti ecosystem (`chatamari/rickshaw`) & native Android verification (`verifylabs-android`) | `Python` · `TypeScript` · `Kotlin` |
+| **Zunun LMS / CMS** | Multi-tenant K–12 LMS serving schools & academies (`Ayata-Incorporation`) — consolidated 10 Go microservices into a unified modular monolith | `Go` · `Fiber` · `gRPC` · `PostgreSQL` · `Redis` · `React` · `Flutter` |
+| **HMIS & mPACS** | WHO/MoHP COVID-19 Screening & HMIS, HL7/FHIR Health Ecosystem (40k+ patients), and Clinical Radiology mPACS EMR (`pacs-backend`, `pacs-fe`) | `Python` · `Java` · `HL7/FHIR` · `React` · `PostgreSQL` · `Docker` |
+| **Avyaas Ecosystem** | SaaS e-learning platform scaled to 100k+ active users and ranked #1 in the App Store (`avyaas-backend-v3`, `avyaas-flutter`, `ebidhya-android`) | `Go` · `React` · `Flutter` · `Kotlin` |
+| **VerifyLabs** | Real-time deepfake detection & media verification (99.2% precision) for European enterprises (`verifylabs-android`, `VerifyLabsAI`) | `Kotlin` · `Python` · `AI / CV` |
+| **IHRTrack / Aura** | Enterprise HR & workforce suite with biometric login, AI facial recognition, RFID access & geolocation (`ihrTrack_landing`, `aura-backend-go`, `aura-ml-engine`) | `Go` · `Python` · `TypeScript` · `Flutter` · `ML` |
+| **NepalDecor** | Nepal's discovery & marketplace platform for home decor and furniture (`nepaldecor-backend-django`, `nepaldecor-frontend`, `nepaldecor-flutter`) | `Python` · `Django` · `Next.js` · `TypeScript` · `Flutter` |
+| **AI-Interviewer & CV Engine** | AI-powered technical interviewing platform (`AI-Interviewer`) & Python `.docx` NLP resume scoring (`Personality-predication-CV-analysis`) | `Python` · `AI / LLM` · `NLP` · `scikit-learn` |
+| **Nepra & Gym-X** | UK–Nepal circular economy B2B trade platform (`nepra`) & full-stack gym management web/mobile suite (`gym-x`, `gym-x-mobile`) | `Python` · `TypeScript` · `Flutter` · `Dart` |
+| **SpeakUp, Monlam & Rickshaw** | Civic/enterprise portals (`Ayata-Outsource`) & Khalti ecosystem membership management (`chatamari/rickshaw`) | `Python` · `React` · `TypeScript` · `Flutter` |
 
 ---
 
