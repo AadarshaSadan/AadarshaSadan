@@ -90,9 +90,6 @@ Building high-integrity, high-concurrency platforms at the intersection of syste
 <div align="center">
   <img src="assets/cto-metrics.svg" alt="CTO GitHub Metrics" />
   <br />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AadarshaSadan&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&hide_rank=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AadarshaSadan&layout=compact&hide_border=true&theme=tokyonight" />
-  <br />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=AadarshaSadan&theme=tokyonight&hide_border=true" />
   <br />
   <img src="https://raw.githubusercontent.com/AadarshaSadan/AadarshaSadan/output/github-contribution-grid-snake-dark.svg" />
